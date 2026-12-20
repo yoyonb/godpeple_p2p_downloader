@@ -1,0 +1,5 @@
+D:\有用的\桌面\hello.exe
+D:\有用的\桌面\hello.dll
+D:\有用的\桌面\hello.deps.json
+D:\有用的\桌面\hello.runtimeconfig.json
+D:\有用的\桌面\hello.pdb
